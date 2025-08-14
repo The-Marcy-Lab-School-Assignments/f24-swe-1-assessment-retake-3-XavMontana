@@ -18,7 +18,7 @@
     "FrScTe16": "From Scratch Tests getPessimisticTotal - adds up all the given numbers to a total and then rounds down to the nearest int",
     "FrScTe17": "From Scratch Tests getNamesOfGreedyGnomes - returns an array of the right length",
     "FrScTe18": "From Scratch Tests getNamesOfGreedyGnomes - returns only the names of the gnomes",
-    "FrScTe19": "From Scratch Tests getNamesOfGreedyGnomes - does not use a for loop",
+    "FrScTe19": "From Scratch Tests getNamesOfGreedyGnomes - does not use a for or while loop",
     "FrScTe20": "From Scratch Tests obliterate - removes all existing properties and adds wasObliterated",
     "FrScTe21": "From Scratch Tests obliterate - removes all existing properties and adds wasObliterated",
     "DeTe1": "Debug Tests fixVariable - The message is logged and returned correctly",
@@ -52,40 +52,41 @@
     "Debug Tests addChildToParentMutation - mutates the parent by adding a child to the tail of the parent's array": "DeTe3",
     "From Scratch Tests appendOrPrepend - adds value to the front or back of a given arr": "FrScTe9",
     "From Scratch Tests appendOrPrepend - handles missing value properly": "FrScTe10",
-    "From Scratch Tests shoutArrayMethod - it does NOT use a for or while loop": "FrScTe6"
+    "From Scratch Tests shoutArrayMethod - it does NOT use a for or while loop": "FrScTe6",
+    "From Scratch Tests getNamesOfGreedyGnomes - does not use a for or while loop": "FrScTe19"
   },
   "testScores": {
     "From Scratch Tests": {
-      "FrScTe1": 0,
-      "FrScTe2": 0,
-      "FrScTe3": 0,
-      "FrScTe4": 0,
-      "FrScTe5": 0,
-      "FrScTe6": 0,
-      "FrScTe7": 0,
-      "FrScTe8": 0,
-      "FrScTe9": 0,
-      "FrScTe10": 0,
-      "FrScTe11": 0,
-      "FrScTe12": 0,
-      "FrScTe13": 0,
-      "FrScTe14": 0,
-      "FrScTe15": 0,
-      "FrScTe16": 0,
-      "FrScTe17": 0,
-      "FrScTe18": 0,
-      "FrScTe19": 0,
-      "FrScTe20": 0
+      "FrScTe1": 1,
+      "FrScTe2": 1,
+      "FrScTe3": 1,
+      "FrScTe4": 1,
+      "FrScTe5": 1,
+      "FrScTe6": 1,
+      "FrScTe7": 1,
+      "FrScTe8": 1,
+      "FrScTe9": 1,
+      "FrScTe10": 1,
+      "FrScTe11": 1,
+      "FrScTe12": 1,
+      "FrScTe13": 1,
+      "FrScTe14": 1,
+      "FrScTe15": 1,
+      "FrScTe16": 1,
+      "FrScTe17": 1,
+      "FrScTe18": 1,
+      "FrScTe19": 1,
+      "FrScTe20": 1
     },
     "Debug Tests": {
-      "DeTe1": 0,
-      "DeTe2": 0,
-      "DeTe3": 0
+      "DeTe1": 1,
+      "DeTe2": 1,
+      "DeTe3": 1
     }
   },
   "humanReadable": {
-    "From Scratch Tests": "0/20",
-    "finalTestScore": "FINAL SCORE: 0/23",
-    "Debug Tests": "0/3"
+    "From Scratch Tests": "20/20",
+    "finalTestScore": "FINAL SCORE: 23/23",
+    "Debug Tests": "3/3"
   }
 }

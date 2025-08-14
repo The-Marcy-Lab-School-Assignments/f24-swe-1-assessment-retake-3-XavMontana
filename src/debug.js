@@ -1,12 +1,13 @@
 const fixVariables = (temp) => {
+  let msg;
   if (temp < 30) {
-    const msg = 'Pretty chilly.';
+    msg = "Pretty chilly.";
   } else if (temp < 70) {
-    const msg = 'Not bad.';
+    msg = "Not bad.";
   } else if (temp < 100) {
-    const msg = 'On the hot side.';
+    msg = "On the hot side.";
   } else {
-    const msg = 'I will die of heat.';
+    msg = "I will die of heat.";
   }
   console.log(msg);
   console.log("And that's how I feel about the temp!");
@@ -14,21 +15,27 @@ const fixVariables = (temp) => {
 };
 
 const doubleAllItemsPurely = (arr) => {
+  let double = [];
   for (let i = 0; i < arr.length; i++) {
-    arr[i] = arr[i] * 2;
+    double.push(arr[i] * 2);
   }
-  return arr;
+  return double;
 };
 
 const addChildToParentMutation = (parent, child) => {
   // this is how we can deeply clone any object, even if it contains other objects:
   // first we convert the parent object into a string
   // then, we parse it to turn it back into an object
+  if (!parent.children) {
+    parent.children = [];
+  }
+
+  // push the child object into the clone
+  parent.children.push(child);
+
   const stringifiedObj = JSON.stringify(parent);
   const clone = JSON.parse(stringifiedObj);
 
-  // push the child object into the clone
-  clone.children.push(child);
   return clone;
 };
 
